@@ -1,3 +1,4 @@
+
 {
   "expo": {
     "name": "TomatoVision AI",
@@ -9,7 +10,15 @@
     },
     "plugins": [
       "expo-image-picker",
-      "onnxruntime-react-native"
+      "onnxruntime-react-native",
+      [
+        "expo-asset",
+        {
+          "assets": [
+            "./assets/best.onnx"
+          ]
+        }
+      ]
     ],
     "assetBundlePatterns": [
       "**/*"
