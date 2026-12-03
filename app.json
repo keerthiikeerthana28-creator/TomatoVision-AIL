@@ -1,3 +1,4 @@
+
 {
   "expo": {
     "name": "TomatoVision AI",
@@ -8,7 +9,12 @@
       "package": "com.tomatovision.ai"
     },
     "plugins": [
-      "expo-image-picker"
+      "expo-image-picker",
+      "onnxruntime-react-native"
+    ],
+    "assetBundlePatterns": [
+      "**/*"
     ]
   }
 }
+
