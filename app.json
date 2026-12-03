@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "TomatoVision AI",
+    "slug": "tomatovision-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.tomatovision.ai"
+    },
+    "plugins": [
+      "expo-image-picker"
+    ]
+  }
+}
