@@ -10,7 +10,6 @@
     },
     "plugins": [
       "expo-image-picker",
-      "onnxruntime-react-native",
       [
         "expo-asset",
         {
